@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generator": "bka-viewer/1.0.0",
+  "generatedAt": "2026-06-30T07:37:00.234Z",
+  "creator": {
+    "handle": "chris",
+    "displayName": "Chris Bender",
+    "bio": "",
+    "siteUrl": "https://chris-bka-public.pages.dev",
+    "language": "en",
+    "discoverable": true
+  },
+  "items": [
+    {
+      "slug": "hello-world",
+      "title": "Hello, world",
+      "summary": "The first post on my new site, on my own infrastructure.",
+      "url": "https://chris-bka-public.pages.dev/posts/hello-world",
+      "publishedAt": "2026-06-30T07:37:00.233Z",
+      "updatedAt": "2026-06-30T07:37:00.233Z",
+      "tags": [
+        "intro"
+      ],
+      "kinds": [
+        "text"
+      ],
+      "discoverable": true,
+      "language": "en",
+      "wordCount": 62,
+      "external": null
+    }
+  ]
+}
